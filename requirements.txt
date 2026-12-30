@@ -1,0 +1,5 @@
+aiogram<3
+emoji<2
+requests
+tinydb
+scrapy
