@@ -14,11 +14,12 @@ Put your bot token in `popularizer.py`, then send `/start` to the bot.
 uv run --no-project --python 3.11 --with-requirements requirements.txt popularizer.py
 ```
 
-The best part: in 2026 the scraper still finds titles and articles. Only the image is lost, because the site changed.
+The best part: in 2026 the scraper still finds titles and articles with the selectors of 2019.
 
 ## What changed since then
 
-- The code: nothing. I only added `requirements.txt`.
+- The image now comes from the `og:image` tag, because the site changed its page. One line.
+- I added `requirements.txt`.
 
 The first commit is the code as I wrote it, without keys and personal data. The second commit is the small push that it needed to start again.
 

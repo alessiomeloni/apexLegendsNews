@@ -57,7 +57,7 @@ def engine():
             except IndexError:
                 news = clean(spider.xpath('//*[@id="inread"]').get())
                 image = spider.xpath(
-                    '//*[@id="bodybg"]/main/div/div[1]/div[2]/img/@data-src'
+                    '//meta[@property="og:image"]/@content'
                 ).get()
                 db.insert({"newsTitle": title, "image": image})
                 return (title, news, image)
