@@ -21,11 +21,11 @@ The best part: in 2026 the scraper still finds titles and articles with the sele
 - The image now comes from the `og:image` tag, because the site changed its page. One line.
 - I added `requirements.txt`.
 
-The first commit is the code as I wrote it, without keys and personal data. The second commit is the small push that it needed to start again.
+The first commit is the code as I wrote it. The second commit is the small push that it needed to start again.
 
 ## Vintage code, handle with care
 
-I wrote this in 2019, when I was a kid with a lot of enthusiasm and very little experience.
+I wrote this in 2019, with a lot of enthusiasm, some experience and still a lot to learn.
 No AI, no autocomplete that thinks for you: only me, a search engine and too many `print()`.
 
 It is not perfect. There are strange names, brave decisions and comments that I would not write today.
